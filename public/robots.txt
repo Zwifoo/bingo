@@ -1,0 +1,6 @@
+# robots.txt
+User-agent: *
+Allow: /
+
+# PWA sitemap
+Sitemap: https://mental-bingo.vercel.app/sitemap.xml

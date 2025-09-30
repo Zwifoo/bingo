@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%)">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#gradient)" stroke="#ffffff" stroke-width="8"/>
+  
+  <!-- Define gradient -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Numbers grid representation -->
+  <g fill="white" font-family="Arial, sans-serif" font-weight="bold">
+    <!-- Row 1 -->
+    <text x="180" y="140" font-size="24" text-anchor="middle">42</text>
+    <text x="256" y="140" font-size="24" text-anchor="middle">17</text>
+    <text x="332" y="140" font-size="24" text-anchor="middle">89</text>
+    
+    <!-- Row 2 -->
+    <text x="180" y="180" font-size="24" text-anchor="middle">63</text>
+    <text x="256" y="180" font-size="24" text-anchor="middle">25</text>
+    <text x="332" y="180" font-size="24" text-anchor="middle">51</text>
+    
+    <!-- Row 3 (highlighted) -->
+    <circle cx="180" cy="215" r="20" fill="#fbbf24"/>
+    <text x="180" y="220" font-size="20" text-anchor="middle" fill="#7c3aed">37</text>
+    <text x="256" y="220" font-size="24" text-anchor="middle">94</text>
+    <text x="332" y="220" font-size="24" text-anchor="middle">18</text>
+    
+    <!-- Row 4 -->
+    <text x="180" y="260" font-size="24" text-anchor="middle">76</text>
+    <text x="256" y="260" font-size="24" text-anchor="middle">33</text>
+    <text x="332" y="260" font-size="24" text-anchor="middle">65</text>
+    
+    <!-- Row 5 -->
+    <text x="180" y="300" font-size="24" text-anchor="middle">29</text>
+    <text x="256" y="300" font-size="24" text-anchor="middle">81</text>
+    <text x="332" y="300" font-size="24" text-anchor="middle">47</text>
+    
+    <!-- Row 6 -->
+    <text x="180" y="340" font-size="24" text-anchor="middle">55</text>
+    <text x="256" y="340" font-size="24" text-anchor="middle">12</text>
+    <text x="332" y="340" font-size="24" text-anchor="middle">98</text>
+  </g>
+  
+  <!-- App name -->
+  <text x="256" y="400" font-size="28" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="white">Mental Bingo</text>
+  
+  <!-- Magic sparkles -->
+  <g fill="#fbbf24">
+    <text x="120" y="120" font-size="20">✨</text>
+    <text x="380" y="130" font-size="16">⭐</text>
+    <text x="100" y="380" font-size="18">🎯</text>
+    <text x="400" y="390" font-size="16">🎲</text>
+  </g>
+</svg>
